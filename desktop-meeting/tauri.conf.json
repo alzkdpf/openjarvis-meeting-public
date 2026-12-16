@@ -1,0 +1,25 @@
+{
+  "productName": "OpenJarvis 회의",
+  "version": "0.1.0",
+  "identifier": "com.openjarvis.meeting",
+  "build": {
+    "frontendDist": "ui"
+  },
+  "app": {
+    "windows": []
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "app"
+    ],
+    "icon": [
+      "../frontend/src-tauri/icons/icon.icns",
+      "../frontend/src-tauri/icons/icon.png"
+    ],
+    "macOS": {
+      "minimumSystemVersion": "13.0",
+      "entitlements": "Entitlements.plist"
+    }
+  }
+}

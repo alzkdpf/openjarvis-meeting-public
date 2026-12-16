@@ -1,0 +1,8 @@
+{
+  "identifier": "meeting",
+  "description": "Allow the packaged meeting window to use the configured chat CLI.",
+  "local": false,
+  "windows": ["meeting"],
+  "remote": { "urls": ["http://127.0.0.1:18765/*"] },
+  "permissions": ["allow-ask-cli"]
+}
